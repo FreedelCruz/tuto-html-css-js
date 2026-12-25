@@ -10,3 +10,19 @@ Mais avant ça ce qui faut savoir sur ces language.
 -*JavaScript:* est un langage de programmation qui permet de creer des interactions entre l'utilisateur et le site web, il sert à dynamiser le contenu du site web.
 
 
+-Qu'est ce qu'un élément en html ?
+    Eh bien c'est un ensemble formé par une balise ouvrante, une balise fermante et le contenu.
+    Exemple: <p>Je mange </p>
+    <p>:C'est la balise ouvrante,
+    </p>:C'est la balise fermante,
+    et Je mange:Le contenu.
+
+-Qu'est ce qu'une balise alors? Et quelles sont les balises qui existent?
+    Une balise est une commande écrite entre chevrons qui indique au navigateur comment afficher ou organiser le contenu d'une page web.
+
+    <:Chevron ouvrant
+    >:Chevron fermant
+#Quelques balises en HTML5:
+    -*<p></p>* :
+
+    De la même façon qu'il existe des balises ouvrantes et fermantes il exite aussi des balises orphélines.

@@ -1,4 +1,4 @@
-# Tutoriel html et css et javaScript
+# Apprendre le développemnt web avec html et css et javaScript
 
 ## Présentation du projet
 
@@ -14,6 +14,12 @@ Ce dépot est un parcours progressif pour apprendre le développement web avec h
 ## Prérequis
 
 Ce dépot est destiné à tout le monde même les débutants complets.
+Mais vous devez disposer:
+
+- d'un ordininateur
+- d'un navigateur
+- d'un éditeur de code
+- d'une connexion internet pour consulter les ressources si nécessaire
 
 ## Environnement de développement
 

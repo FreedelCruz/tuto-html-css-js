@@ -34,31 +34,31 @@ une balise fermante et le contenu.
 `</p>`:La balise fermante,
 et **Bonjour le monde** c'est le contenu.
 
-Ensemble ils forment l'élément.
+Ensemble ils forment l'élément paragraphe.
 Par ailleur on distingue également des élements vides.
 
-*Exemple:* `<img scr="image/picture1.png" alt='Un paysage'>`ou `<br>`
+*Exemple:* `<img src="image/picture1.png" alt='Un paysage'>`ou `<br>`
 
 Syntaxiquement ce sont également des éléments on les appelent des balises
-autofermantes ou orphelines. Ne vous inquiter pas de la signification ou du role de ces balises nous y reviendrons.
+autofermantes ou orphelines. Ne vous inquiter pas de la signification ou du rôle de ces balises nous y reviendrons.
 
 ## 5. Syntaxe de base d'une page web
 
 ```html
-    <!Doctype html>
+    <!DOCTYPE html>
     <html lang="fr">
         <head></head>
         <body></body>
-    <html>
+    </html>
 ```
 
-## 5. Role de chaque élément de la syntaxe
+## 6. Rôle de chaque élément de la syntaxe
 
-- `<!Doctype html>`:Indique quelle type de document le navigateur devra ouvrir.
+- `<!DOCTYPE html>`:Indique quelle type de document le navigateur devra ouvrir.
 Elle indique au navigateur d'utiliser le mode standard afin qu'il puisse utiliser les règles de mise en page moderne.
 Elle n'est pas obligatoire pour afficher une page, mais il est fortement recommandé, parce que sans lui certains navigateur passe en quirks mode qui donne une rendue ancienne et incohérente.
 
-- `<html lang='fr'>`.....`<html>`: C'est l'élément racine de la page web. Elle contient tout les autres élément de la page.
+- `<html lang='fr'>`.....`</html>`: C'est l'élément racine de la page web. Elle contient tout les autres élément de la page.
 `lang='fr'` est ici cee qu'on appelle un attribu, et ici il a pour valeur fr.
 Cet attribu permet d'indiquer la langue du contenu, dans notre cas le français.
 

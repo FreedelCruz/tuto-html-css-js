@@ -21,12 +21,12 @@ Ce dépot est destiné à tout le monde même les débutants complets.
 
 ## Programme
 
-- day1 :Structure d'un document[day1/]
-- day2 :Syntaxe et quelques balises[day2/]
+- [day1 :Structure d'un document](day1/)
+- [day2 :Syntaxe et quelques balises](day2/)
 
 ## Projets pratiques
 
-Voir le dossier projet/[projet/].
+[Voir le dossier projet/](projet/).
 
 ## Auteur
 

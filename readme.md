@@ -1,19 +1,19 @@
-# Apprendre le développemnt web avec html et css et javaScript
+# Apprendre le développement web avec html et css et javaScript
 
 ## Présentation du projet
 
-Ce dépot est un parcours progressif pour apprendre le développement web avec html,css et javaScript.
+Ce dépot est un parcours progressif pour apprendre le développement web avec **html**, **css** et **javaScript**.
 
 ## Objectifs
 
 - Comprendre HTML
-- Maitriser CSS
+- Maîtriser CSS
 - Apprendre JavaScript
 - Réaliser des projets pratiques
 
 ## Prérequis
 
-Ce dépot est destiné à tout le monde même les débutants complets.
+Ce dépôt est destiné à tout le monde même les débutants complets.
 Mais vous devez disposer:
 
 - d'un ordininateur
@@ -32,7 +32,7 @@ Mais vous devez disposer:
 
 ## Projets pratiques
 
-[Voir le dossier projet/](projet/).
+[Voir le dossier projets](projets/).
 
 ## Auteur
 

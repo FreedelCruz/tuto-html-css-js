@@ -105,7 +105,7 @@ Pour le fait l'on ajoute l'attribut id à l'élément qu'on veut pointer puisque
     .
     .
     .
-    <a href="#comptence">Aller vers le haut</a>
+    <a href="#competence">Aller vers le haut</a>
 ```
 
 Le comportement attendu est que au clic sur le 'lien aller vers le haut', que le navigateur nous ramène au niveau du titre principale si entre temps en scrollant il a disparu de l'écran.
@@ -116,7 +116,7 @@ Et vous remarquerez que l'attribut href a pour valeur cette fois #competence. # 
 - Liste non ordonnée
   
   Pour écrire une liste non ordonnée en html on utilise la balise ul avec li
-  ul pour unordinary list et li pour list item.
+  ul pour unordered list et li pour list item.
 
   Syntaxe:
 
@@ -139,7 +139,7 @@ Et vous remarquerez que l'attribut href a pour valeur cette fois #competence. # 
   - Liste Ordonnée
   
   Pour écrire une liste ordonnée de chose en html on utilise la balise  ol avec la balise li.
-  ol pour ordinary list et li comme vous le savez déjà list item.
+  ol pour ordered list et li comme vous le savez déjà list item.
 
   Syntaxe:
 
